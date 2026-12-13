@@ -1,0 +1,10 @@
+name = "roxana-studio-image-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+# Replace with the exact published app origin, e.g. https://yourname.github.io
+ALLOWED_ORIGIN = "http://localhost:8000"
